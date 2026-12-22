@@ -91,12 +91,11 @@
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Navya-1803&theme=github-compact&hide_border=true)](https://github.com/Navya-1803)
+[![GitHub Activity Graph](https://github-act-graph.rodriaum.com/graph?username=Navya-1803&theme=github-compact&hide_border=true)](https://github.com/Navya-1803)
 
 </div>
 
 ---
-
 
 ## 🐍 Watch My Contributions Get Eaten!
 
