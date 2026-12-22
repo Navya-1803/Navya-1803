@@ -2,7 +2,6 @@
 
 🎓 Final-year B.Tech CSE-IT student at **SRMIST** | Passionate about software development, AI/ML, backend development, and building technology for social good.
 
-
 ## 🚀 What I'm Working On
 
 - ☕ Learning and building backend applications using **Java, Spring Core & Spring Boot**
@@ -12,7 +11,6 @@
 - 🏛️ Expanding **Subsidy Finder** – a portal to help citizens explore government and private welfare schemes
 - ⚖️ Exploring **legal-tech, AI/ML and NLP** applications
 - 💡 Practicing DSA and problem solving
-
 
 ## 🛠️ Skills & Tools
 
@@ -38,7 +36,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-
 ## 📚 Currently Learning
 
 **Java & Spring**
@@ -51,7 +48,6 @@
 
 `Controller Layer` `Service Layer` `Repository Layer`
 
-
 ## 📌 Featured Projects
 
 - 🔗 [**Judicial Digital Twin**](https://github.com/Navya-1803): Legal AI and large-scale judicial analytics platform using NLP, LegalBERT, machine learning, and PostgreSQL
@@ -60,21 +56,42 @@
 - 🔗 [**BookVerse**](https://github.com/Navya-1803): Social platform concept for book lovers inspired by Goodreads and Fable
 - 🔗 [**Hospital Management System**](https://github.com/Navya-1803/Hospital_Management): Python + Tkinter desktop application with MySQL backend
 
+## 📊 GitHub Statistics
 
-## 📊 GitHub Stats
+<div align="center">
 
-[![Navya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true)](https://github.com/Navya-1803)
+<!-- Overall GitHub Stats -->
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true" alt="Navya's GitHub statistics" />
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Navya-1803&layout=compact&langs_count=8&theme=transparent&hide_border=true)](https://github.com/Navya-1803)
+<!-- Top Programming Languages -->
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Navya-1803&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top programming languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Navya-1803&theme=transparent&hide_border=true)
+<!-- Contribution Streak -->
+<img width="70%" src="https://streak-stats.demolab.com?user=Navya-1803&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Navya-1803&theme=transparent&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
+<!-- Combined contribution dashboard -->
+<a href="https://gitshine.com/stats/Navya-1803">
+  <img src="https://gitshine.com/card/Navya-1803" alt="GitHub activity dashboard" />
+</a>
 
-[![Navya's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Navya-1803&theme=transparent&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<!-- Profile Views -->
+<img src="https://komarev.com/ghpvc/?username=Navya-1803&label=Profile%20Views&color=1abc9c&style=for-the-badge" alt="Profile Views" />
 
-<img src="https://komarev.com/ghpvc/?username=Navya-1803&label=Profile%20Views&color=1abc9c&style=for-the-badge" alt="Profile Views" width="160"/>
+</div>
 
+## 🐍 Contribution Graph
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
+
+</div>
+
+## 📈 GitHub Metrics
+
+[![Metrics](https://github.com/Navya-1803/Navya-1803/raw/main/github-metrics.svg)](https://github.com/lowlighter/metrics)
+
+> **Setup note:** The contribution snake and metrics image are generated files. Configure the GitHub Actions workflows in [Platane/snk](https://github.com/Platane/snk) and [lowlighter/metrics](https://github.com/lowlighter/metrics) to generate and commit these SVGs to this repository before relying on them.
 
 ## 🔬 Research & Experience
 
@@ -82,13 +99,11 @@
 - **Summer Trainee — BSNL:** Explored telecommunications concepts, network architecture, and related technologies.
 - **IEEE Xplore Publication:** *Comparative Study of Clustering Algorithms for Geospatial Legal Data Analysis*.
 
-
 ## 👩‍💼 Leadership
 
 **Aaruush — SRMIST | Committee Head, QA & HR**
 
 Leading quality assurance activities, documentation, team management, planning, reporting, and event execution.
-
 
 ## 🎯 Areas of Interest
 
@@ -98,12 +113,10 @@ Leading quality assurance activities, documentation, team management, planning, 
 
 `Data Science` `Big Data Analytics` `Legal Technology`
 
-
 ## 📬 Contact Me
 
 - 📧 Email: navya3989@gmail.com
 - 💼 LinkedIn: [Navya Raj](https://www.linkedin.com/in/navya-raj-473710302/)
-
 
 ## 🎯 Fun Fact
 
