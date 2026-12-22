@@ -87,6 +87,26 @@
 
 ---
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://gitshine.com/trophy?username=Navya-1803&theme=flat&column=6&no-frame=true&no-bg=true" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+## 📊 Contribution Overview
+
+<div align="center">
+
+[![GitHub Stats](https://gitshine.com/card/Navya-1803)](https://gitshine.com/stats/Navya-1803)
+
+</div>
+
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
