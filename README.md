@@ -1,6 +1,15 @@
+
 # 👋 Hi, I'm Navya Raj
 
 🎓 Final-year B.Tech CSE-IT student at **SRMIST** | Passionate about software development, AI/ML, backend development, and building technology for social good.
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+Developer;Backend+Development+Enthusiast;AI%2FML+%26+NLP+Explorer;Building+Projects+That+Matter)](https://git.io/typing-svg)
+
+</div>
+
+---
 
 ## 🚀 What I'm Working On
 
@@ -11,6 +20,8 @@
 - 🏛️ Expanding **Subsidy Finder** – a portal to help citizens explore government and private welfare schemes
 - ⚖️ Exploring **legal-tech, AI/ML and NLP** applications
 - 💡 Practicing DSA and problem solving
+
+---
 
 ## 🛠️ Skills & Tools
 
@@ -36,6 +47,8 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
+---
+
 ## 📚 Currently Learning
 
 **Java & Spring**
@@ -48,50 +61,98 @@
 
 `Controller Layer` `Service Layer` `Repository Layer`
 
+---
+
 ## 📌 Featured Projects
 
-- 🔗 [**Judicial Digital Twin**](https://github.com/Navya-1803): Legal AI and large-scale judicial analytics platform using NLP, LegalBERT, machine learning, and PostgreSQL
-- 🔗 [**CyberAware**](https://github.com/Navya-1803/CyberAware): Flask-based web tool for detecting scams in SMS, URLs, and UPI requests
-- 🔗 [**Subsidy-Finder**](https://github.com/Navya-1803/Subsidy-Finder): Flask web application for exploring government and private welfare schemes
-- 🔗 [**BookVerse**](https://github.com/Navya-1803): Social platform concept for book lovers inspired by Goodreads and Fable
-- 🔗 [**Hospital Management System**](https://github.com/Navya-1803/Hospital_Management): Python + Tkinter desktop application with MySQL backend
+- 🔗 [**Judicial Digital Twin**](https://github.com/Navya-1803): Legal AI and large-scale judicial analytics platform using NLP, LegalBERT, machine learning, and PostgreSQL.
+- 🔗 [**CyberAware**](https://github.com/Navya-1803/CyberAware): Flask-based web tool for detecting scams in SMS, URLs, and UPI requests.
+- 🔗 [**Subsidy Finder**](https://github.com/Navya-1803): Flask web application for exploring government and private welfare schemes.
+- 🔗 [**BookVerse**](https://github.com/Navya-1803): Social platform concept for book lovers inspired by Goodreads and Fable.
+- 🔗 [**Hospital Management System**](https://github.com/Navya-1803/Hospital_Management): Python + Tkinter desktop application with MySQL backend.
+
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<!-- Overall GitHub Stats -->
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true" alt="Navya's GitHub statistics" />
+<!-- Overall GitHub Statistics -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
 <!-- Top Programming Languages -->
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Navya-1803&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top programming languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navya-1803&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top Languages" />
 
 <!-- Contribution Streak -->
-<img width="70%" src="https://streak-stats.demolab.com?user=Navya-1803&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-
-<!-- Combined contribution dashboard -->
-<a href="https://gitshine.com/stats/Navya-1803">
-  <img src="https://gitshine.com/card/Navya-1803" alt="GitHub activity dashboard" />
-</a>
-
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=Navya-1803&label=Profile%20Views&color=1abc9c&style=for-the-badge" alt="Profile Views" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Navya-1803&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
-## 🐍 Contribution Graph
+---
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Navya-1803&theme=github-compact&hide_border=true)](https://github.com/Navya-1803)
 
 </div>
 
-## 📈 GitHub Metrics
+---
 
-[![Metrics](https://github.com/Navya-1803/Navya-1803/raw/main/github-metrics.svg)](https://github.com/lowlighter/metrics)
+## 🏆 GitHub Achievements
 
-> **Setup note:** The contribution snake and metrics image are generated files. Configure the GitHub Actions workflows in [Platane/snk](https://github.com/Platane/snk) and [lowlighter/metrics](https://github.com/lowlighter/metrics) to generate and commit these SVGs to this repository before relying on them.
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Navya-1803/Navya-1803/main/github-achievements.svg" width="100%" alt="GitHub Achievements" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+---
+
+## 📂 Repository Showcase
+
+<div align="center">
+
+<a href="https://github.com/Navya-1803/fundo-frontend">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Navya-1803&repo=fundo-frontend&theme=transparent&hide_border=true" alt="Fundoo Notes Frontend" />
+</a>
+
+<a href="https://github.com/Navya-1803/fundo-backend">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Navya-1803&repo=fundo-backend&theme=transparent&hide_border=true" alt="Fundoo Notes Backend" />
+</a>
+
+<a href="https://github.com/Navya-1803/CyberAware">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Navya-1803&repo=CyberAware&theme=transparent&hide_border=true" alt="CyberAware" />
+</a>
+
+</div>
+
+---
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Navya-1803&label=PROFILE+VIEWS&color=1abc9c&style=for-the-badge" alt="Profile Views" />
+
+</div>
+
+---
 
 ## 🔬 Research & Experience
 
@@ -99,11 +160,15 @@
 - **Summer Trainee — BSNL:** Explored telecommunications concepts, network architecture, and related technologies.
 - **IEEE Xplore Publication:** *Comparative Study of Clustering Algorithms for Geospatial Legal Data Analysis*.
 
+---
+
 ## 👩‍💼 Leadership
 
 **Aaruush — SRMIST | Committee Head, QA & HR**
 
 Leading quality assurance activities, documentation, team management, planning, reporting, and event execution.
+
+---
 
 ## 🎯 Areas of Interest
 
@@ -113,10 +178,27 @@ Leading quality assurance activities, documentation, team management, planning, 
 
 `Data Science` `Big Data Analytics` `Legal Technology`
 
-## 📬 Contact Me
+---
 
-- 📧 Email: navya3989@gmail.com
-- 💼 LinkedIn: [Navya Raj](https://www.linkedin.com/in/navya-raj-473710302/)
+## 📬 Connect With Me
+
+<div align="center">
+
+<a href="mailto:navya3989@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+
+<a href="https://www.linkedin.com/in/navya-raj-473710302/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="https://github.com/Navya-1803">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+</div>
+
+---
 
 ## 🎯 Fun Fact
 
