@@ -77,13 +77,10 @@
 
 <div align="center">
 
-<!-- Overall GitHub Statistics -->
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<!-- Top Programming Languages -->
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navya-1803&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top Languages" />
 
-<!-- Contribution Streak -->
 <img width="70%" src="https://streak-stats.demolab.com?user=Navya-1803&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
@@ -95,30 +92,6 @@
 <div align="center">
 
 [![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Navya-1803&theme=github-compact&hide_border=true)](https://github.com/Navya-1803)
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Navya-1803/Navya-1803/main/github-achievements.svg" width="100%" alt="GitHub Achievements" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake.svg">
-</picture>
 
 </div>
 
