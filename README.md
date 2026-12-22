@@ -77,7 +77,7 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Navya-1803&show_icons=true&theme=transparent&hide_border=true&rank_icon=default" alt="GitHub Statistics" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navya-1803&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top Languages" />
 
