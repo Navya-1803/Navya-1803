@@ -97,6 +97,26 @@
 
 ---
 
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake-dark.svg">
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake.svg">
+
+  <img alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Navya-1803/Navya-1803/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+---
+
 ## 📂 Repository Showcase
 
 <div align="center">
